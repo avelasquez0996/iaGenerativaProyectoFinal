@@ -1,0 +1,6 @@
+numero_pedido,id_cliente,id_producto,nombre_producto,categoria,estado_producto,dias_desde_compra,valor,metodo_pago
+PED-1001,CLI-001,ECOBOTELLA-001,Botella reutilizable de acero,hogar,sin_usar,12,85000,tarjeta
+PED-1002,CLI-002,ECOCARGADOR-003,Cargador solar portátil,tecnologia,sin_usar,45,150000,transferencia
+PED-1003,CLI-003,ECOCREMA-004,Crema natural hidratante,cosmetica,abierto,5,42000,tarjeta
+PED-1004,CLI-004,ECOCUADERNO-002,Cuaderno reciclado premium,papeleria,sin_usar,20,28000,efectivo
+PED-1005,CLI-005,ECOBOLSA-005,Bolsa compostable x 30 unidades,hogar,danado_transporte,3,22000,tarjeta

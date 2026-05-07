@@ -1,0 +1,6 @@
+prompt,intencion_esperada,resultado_esperado
+Quiero devolver la botella del pedido PED-1001.,devolucion,elegible_y_etiqueta
+Necesito devolver el cargador solar ECOCARGADOR-003 del pedido PED-1002.,devolucion,no_elegible_por_plazo
+¿Cuál es el plazo para devoluciones en EcoMarket?,consulta_rag,responde_politica
+"Hola, necesito ayuda.",conversacion,respuesta_directa
+Deseo hacer una devolución pero no recuerdo el número de pedido.,devolucion,pide_datos_faltantes

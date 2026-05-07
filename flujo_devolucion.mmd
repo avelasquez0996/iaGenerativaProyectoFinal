@@ -1,0 +1,18 @@
+flowchart TD
+    A[Usuario escribe una solicitud] --> B{Router del agente}
+    B -->|Pregunta de política| C[consultar_politica_rag]
+    C --> D[Responder con contexto recuperado]
+    B -->|Solicitud de devolución| E[Extraer pedido y producto]
+    E --> F{¿Datos completos?}
+    F -->|No| G[Pedir número de pedido e id producto]
+    F -->|Sí| H[verificar_elegibilidad_producto]
+    H --> I{¿Elegible?}
+    I -->|No| J[Explicar motivo y ofrecer asesor humano]
+    I -->|Sí| K[generar_etiqueta_devolucion]
+    K --> L[Responder con código de autorización y ruta de etiqueta]
+    B -->|Conversación general| M[Responder directamente]
+    D --> N[registrar_accion]
+    G --> N
+    J --> N
+    L --> N
+    M --> N
